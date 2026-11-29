@@ -1,4 +1,4 @@
-document.addEventListener("DOMContentLoaded",()=>{
+var crAnalytics=document.createElement("script");crAnalytics.src="https://crowrulesentertainment-oss.github.io/crowrulesentertainment/js/company-analytics.js?v=20261129-v3";crAnalytics.dataset.division="back-deck-live";document.head.appendChild(crAnalytics);document.addEventListener("DOMContentLoaded",()=>{
  const ADMIN_URL="https://crowrulesentertainment-oss.github.io/backdecklive/production-center/";
  const toggle=document.querySelector(".menu-toggle"),nav=document.querySelector(".main-nav");
  // Keep the authenticated production workspace reachable from every public page.
